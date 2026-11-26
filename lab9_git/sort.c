@@ -8,4 +8,4 @@ void bubble_sort(int arr[], int n) {
             }
         }
     }
-} // сортировка пузырьком
+}
